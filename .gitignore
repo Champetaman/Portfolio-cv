@@ -53,3 +53,6 @@ favicon_io.zip
 .impeccable/live/deferred-svelte-component-accepts.json
 .impeccable/live/*.png
 # impeccable-ignore-end
+
+# MD Files
+LIGHTHOUSE.md
