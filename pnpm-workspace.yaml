@@ -21,3 +21,5 @@ overrides:
   "@sveltejs/vite-plugin-svelte": 7.3.0
   # Fix GHSA-3g3m-2fjr-6pw4 and GHSA-g3hv-75wg-m249 in Vercel's file tracer.
   "@vercel/nft@1.11.1>glob": 14.0.5
+  # node-pre-gyp still requests tar 7. Version 8.0.2 fixes GHSA-7c32-79xj-j3jp and the tar 7 advisories.
+  "@mapbox/node-pre-gyp@2.0.3>tar": 8.0.2
